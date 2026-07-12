@@ -125,7 +125,7 @@ export default function Personal() {
             Here is my{' '}
             <a
               className="text-foreground underline"
-              href="/pdf/Zhengyang_li_CV(2026.4.28).pdf"
+              href="/pdf/Zhengyang_li_CV(2026.7.12).pdf"
               target="_blank"
               rel="noopener noreferrer"
             >
