@@ -111,15 +111,23 @@ export default function Personal() {
           </p>
           <br />
           <p className="text-muted-foreground">
-            My research focuses on the interdisciplinary intersection of
-            Human-AI Interaction, Spatial Computing, and Data Visualization, and
-            my work centers on designing interactive systems that shape and
-            inform human behavior.
+            My research focuses on Human-Centered AI and Human-AI Interaction.
+            I am interested in designing intelligent interactive systems that
+            help people understand, organize, and act on complex information,
+            especially in knowledge work, sensemaking, and decision-making
+            contexts.
           </p>
           <br />
           <p className="text-muted-foreground">
-            My technical skills include Python, PyTorch, Unity development, and
-            JavaScript.
+            I am particularly interested in AI agents and copilots that support
+            human thinking while preserving user control, transparency, and
+            accountability.
+          </p>
+          <br />
+          <p className="text-muted-foreground">
+            My technical skills include Python, PyTorch, JavaScript, React,
+            Next.js, data visualization, interactive prototyping, and machine
+            learning model development.
           </p>
           <p className="text-muted-foreground mt-3">
             Here is my{' '}
