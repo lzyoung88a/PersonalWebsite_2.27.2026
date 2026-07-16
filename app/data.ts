@@ -79,7 +79,8 @@ export const PROJECTS: Project[] = [
     id: 'liu2025inner',
   },
   {
-    title: 'TextScape: Dyslexia-Focused Text Visualization System',
+    title:
+      'TextScape: An Interactive Visualization System for Exploring Complex Literary Texts',
     authors: ['Zhengyang Li', 'Wenyan Xie', 'Zhenzhen Guo'],
     year: 2024,
     image: '/img/projects/Portfolio_Zhengyang Li_0116(1)_14.png',
