@@ -85,6 +85,8 @@ export const PROJECTS: Project[] = [
     year: 2024,
     image: '/img/projects/Portfolio_Zhengyang Li_0116(1)_14.png',
     selected: true,
+    description:
+      'TextScape is an interactive visualization system for exploring complex literary texts through multiple structural views. It transforms characters, locations, and sentence-level relationships into visual maps that help readers trace narrative patterns, compare chapters, and make sense of dense storylines. By combining text analysis, network visualization, and spatial mapping, the system supports a more exploratory way to understand long-form literature.',
 
     id: 'liu2024humanio',
   },
