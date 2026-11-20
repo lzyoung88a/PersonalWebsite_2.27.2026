@@ -1,10 +1,16 @@
 import type { MDXComponents } from 'mdx/types'
 import { ComponentPropsWithoutRef } from 'react'
 import { highlight } from 'sugar-high'
+import { AgencyLayersDiagram } from '@/components/ui/agency-layers-diagram'
+import { AttributionDiagram } from '@/components/ui/attribution-diagram'
+import { NegotiationSpectrumDiagram } from '@/components/ui/negotiation-spectrum-diagram'
 
 export function useMDXComponents(components: MDXComponents): MDXComponents {
   return {
     ...components,
+    AgencyLayersDiagram,
+    AttributionDiagram,
+    NegotiationSpectrumDiagram,
     Cover: ({
       src,
       alt,

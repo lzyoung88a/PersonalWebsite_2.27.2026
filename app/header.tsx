@@ -13,7 +13,10 @@ export function Header() {
 
   useEffect(() => {}, [])
 
-  if (pathname?.startsWith('/projects')) {
+  if (
+    pathname?.startsWith('/projects') ||
+    pathname?.startsWith('/blog')
+  ) {
     return null
   }
 

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420">
+  <rect x="0" y="0" width="800" height="420" fill="none"/>
+  <g fill="none" stroke="#888888" stroke-width="2">
+    <!-- forearm -->
+    <path d="M 120 240 C 120 196, 200 178, 320 178 L 560 178 C 640 178, 690 200, 690 228 C 690 256, 640 272, 560 272 L 320 272 C 200 272, 120 284, 120 240 Z"/>
+    <!-- wrist / hand hint -->
+    <path d="M 690 210 C 720 206, 748 210, 762 222"/>
+    <path d="M 690 246 C 720 250, 744 246, 758 236"/>
+    <!-- electrode pads -->
+    <rect x="330" y="192" width="52" height="34" rx="6"/>
+    <rect x="410" y="196" width="52" height="34" rx="6"/>
+    <!-- lead wires -->
+    <path d="M 356 192 C 356 150, 380 130, 420 118" stroke-dasharray="5 4"/>
+    <path d="M 436 196 C 436 158, 448 136, 470 124" stroke-dasharray="5 4"/>
+    <!-- stimulator box -->
+    <rect x="420" y="72" width="110" height="46" rx="8"/>
+  </g>
+  <g fill="#888888" font-family="Georgia, serif">
+    <text x="475" y="100" font-size="15" text-anchor="middle">stimulator</text>
+    <text x="356" y="316" font-size="15" text-anchor="middle">electrode</text>
+    <text x="356" y="336" font-size="15" text-anchor="middle">pair on forearm</text>
+    <text x="400" y="390" font-size="16" text-anchor="middle" font-style="italic">schematic — real setup photo coming</text>
+  </g>
+</svg>
