@@ -12,7 +12,6 @@ import {
 } from '@/components/ui/dialog'
 import { PROJECTS, HIGHLIGHTED_AUTHORS } from '../../data'
 import { AdaptiveLoopDiagram } from '@/components/ui/adaptive-loop-diagram'
-import { CLTaxonomyDiagram } from '@/components/ui/cl-taxonomy-diagram'
 import { MappingDiagram } from '@/components/ui/mapping-diagram'
 
 const IMG = '/img/projects/mind-adaptive-space'
@@ -246,42 +245,6 @@ export default function ProjectDetail() {
         />
       </Section>
 
-      <Section id="theory" title="Theoretical Anchor: Extraneous Cognitive Load">
-        <P>
-          <a
-            className="text-foreground underline"
-            href="https://doi.org/10.1207/s15516709cog1202_4"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Cognitive Load Theory
-          </a>{' '}
-          offers a precise counterpart to openness:{' '}
-          <a
-            className="text-foreground underline"
-            href="https://doi.org/10.1007/s10648-019-09465-5"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            extraneous cognitive load
-          </a>{' '}
-          — the portion of load that is not inherent to the task itself, but
-          imposed by the environment. An open space — tall, bright,
-          unobstructed, sparsely furnished — presents a simple visual field
-          with few competing stimuli, and therefore a low extraneous load; a
-          closed, partitioned, cluttered space does the opposite.{' '}
-          <B>A moderate load is optimal</B>; both excess and deficit hurt
-          performance.
-        </P>
-        <figure>
-          <CLTaxonomyDiagram />
-          <figcaption className="text-muted-foreground mt-2 text-xs">
-            Cognitive load decomposes into intrinsic load (from the task) and
-            extraneous load (imposed by the environment).
-          </figcaption>
-        </figure>
-      </Section>
-
       <Section id="variables" title="Operationalizing Openness">
         <P>
           To make openness something a system can control, I decomposed it into
@@ -370,6 +333,46 @@ export default function ProjectDetail() {
             rate-limited.
           </figcaption>
         </figure>
+      </Section>
+
+      <Section id="testing" title="Testing & Data Collection">
+        <P>
+          To collect data, I ran a within-subject study: 10 participants, 4
+          spatial conditions — one per variable — with EEG recorded throughout,
+          so cognitive load could be estimated and compared across spaces.
+        </P>
+        <Figure
+          src={`${IMG}/four-variables.png`}
+          alt="User study process across the four conditions"
+          caption="Study protocol: five minutes per room, one variable manipulated at a time, with memorization tasks inside each space."
+        />
+        <div className="grid grid-cols-1 gap-4 sm:grid-cols-2">
+          <Figure
+            src={`${IMG}/test-env.png`}
+            alt="Test environment with EEG and VR recording"
+            caption="The test environment: VR view, EEG stream, and participant behavior recorded simultaneously."
+          />
+          <Figure
+            src={`${IMG}/interaction.png`}
+            alt="Interaction inside the VR task"
+            caption="Inside the task: viewing, rotating, and organizing objects in the virtual space."
+          />
+        </div>
+        <Figure
+          src={`${IMG}/testees.png`}
+          alt="The ten study participants"
+          caption="Ten participants took part in the within-subject study."
+        />
+        <Figure
+          src={`${IMG}/eeg-samples.png`}
+          alt="EEG data samples annotated with behavior"
+          caption="EEG samples aligned with observed behavior — adjusting viewing angle, shuttling between partitions, leaning toward windows — showing how load tracks spatial experience."
+        />
+        <P>
+          The collected EEG and the estimated load show how cognitive load
+          tracks spatial experience across the four conditions — the empirical
+          basis for the closed loop between brain and space.
+        </P>
       </Section>
 
       <Section id="update" title="September 2026 Update: A Revised Pipeline">
@@ -467,64 +470,17 @@ export default function ProjectDetail() {
         </P>
       </Section>
 
-      <Section id="deployment" title="Deployment — Running Live on Quest 2">
+      <Section id="deployment" title="The Adaptive Loop, Live on Quest 2">
         <P>
           The full loop — sensing, estimation, mapping, re-rendering — runs
           live on a Quest 2, making the system a genuinely wearable platform
           rather than a desktop demo.
         </P>
-        <div className="grid grid-cols-1 gap-4 sm:grid-cols-2">
-          <Figure
-            src={`${IMG}/vr-low-load.png`}
-            alt="VR platform in a low-load state"
-            caption="Low concentration: the system raises external load with a richer, more complex space."
-          />
-          <Figure
-            src={`${IMG}/vr-high-load.png`}
-            alt="VR platform in a high-load state"
-            caption="High cognitive load: the space pares itself down to a simpler, calmer room."
-          />
-        </div>
-      </Section>
-
-      <Section id="testing" title="Testing & Data Collection">
-        <P>
-          To collect data, I ran a within-subject study: 10 participants, 4
-          spatial conditions — one per variable — with EEG recorded throughout,
-          so cognitive load could be estimated and compared across spaces.
-        </P>
         <Figure
-          src={`${IMG}/four-variables.png`}
-          alt="User study process across the four conditions"
-          caption="Study protocol: five minutes per room, one variable manipulated at a time, with memorization tasks inside each space."
+          src={`${IMG}/quest-live.gif`}
+          alt="The space adapting in real time on the Quest 2"
+          caption="The loop running live: walls, windows, partitions and furniture re-generate in real time as the estimated cognitive load changes."
         />
-        <div className="grid grid-cols-1 gap-4 sm:grid-cols-2">
-          <Figure
-            src={`${IMG}/test-env.png`}
-            alt="Test environment with EEG and VR recording"
-            caption="The test environment: VR view, EEG stream, and participant behavior recorded simultaneously."
-          />
-          <Figure
-            src={`${IMG}/interaction.png`}
-            alt="Interaction inside the VR task"
-            caption="Inside the task: viewing, rotating, and organizing objects in the virtual space."
-          />
-        </div>
-        <Figure
-          src={`${IMG}/testees.png`}
-          alt="The ten study participants"
-          caption="Ten participants took part in the within-subject study."
-        />
-        <Figure
-          src={`${IMG}/eeg-samples.png`}
-          alt="EEG data samples annotated with behavior"
-          caption="EEG samples aligned with observed behavior — adjusting viewing angle, shuttling between partitions, leaning toward windows — showing how load tracks spatial experience."
-        />
-        <P>
-          The collected EEG and the estimated load show how cognitive load
-          tracks spatial experience across the four conditions — the empirical
-          basis for the closed loop between brain and space.
-        </P>
       </Section>
 
       <Section id="closing" title="Takeaway">
