@@ -195,12 +195,12 @@ export default function ProjectDetail() {
 
       <Section id="vision" title="Research Vision">
         <P>
-          My broader research interest is <B>modeling human intent from
-          physiological and behavioral data</B> — so that systems can better
-          understand people, and ultimately collaborate with them
-          bidirectionally, augmenting human capability. This project is an
-          early step: using brain signals as a channel through which a space
-          can understand — and respond to — its occupant.
+          My broader research interest is <B>using data efficiently to model
+          human intent</B> — so that systems can better understand people, and
+          ultimately collaborate with them bidirectionally, augmenting human
+          capability. This project is an early step: using brain signals as a
+          channel through which a space can understand — and respond to — its
+          occupant.
         </P>
       </Section>
 
@@ -487,11 +487,11 @@ export default function ProjectDetail() {
         </div>
       </Section>
 
-      <Section id="evaluation" title="Evaluation">
+      <Section id="testing" title="Testing & Data Collection">
         <P>
-          To validate the system, I ran a within-subject study: 10 participants,
-          4 spatial conditions — one per variable — with EEG recorded
-          throughout, so estimated load could be compared across spaces.
+          To collect data, I ran a within-subject study: 10 participants, 4
+          spatial conditions — one per variable — with EEG recorded throughout,
+          so cognitive load could be estimated and compared across spaces.
         </P>
         <Figure
           src={`${IMG}/four-variables.png`}
@@ -521,9 +521,9 @@ export default function ProjectDetail() {
           caption="EEG samples aligned with observed behavior — adjusting viewing angle, shuttling between partitions, leaning toward windows — showing how load tracks spatial experience."
         />
         <P>
-          The results confirmed that the space adapts in real time to different
-          cognitive-load levels and regulates itself accordingly — closing the
-          loop between brain and environment.
+          The collected EEG and the estimated load show how cognitive load
+          tracks spatial experience across the four conditions — the empirical
+          basis for the closed loop between brain and space.
         </P>
       </Section>
 
