@@ -113,27 +113,15 @@ export default function Personal() {
           <p className="text-muted-foreground">
             My research focuses on Human-Centered AI and Human-AI Interaction.
             I am interested in designing intelligent interactive systems that
-            help people understand, organize, and act on complex information,
-            especially in knowledge work, sensemaking, and decision-making
-            contexts.
-          </p>
-          <br />
-          <p className="text-muted-foreground">
-            I am particularly interested in AI agents and copilots that support
-            human thinking while preserving user control, transparency, and
-            accountability.
-          </p>
-          <br />
-          <p className="text-muted-foreground">
-            My technical skills include Python, PyTorch, JavaScript, React,
-            Next.js, data visualization, interactive prototyping, and machine
-            learning model development.
+            understand human states and intent — especially through
+            physiological and behavioral signals — and adapt to support human
+            thinking and action.
           </p>
           <p className="text-muted-foreground mt-3">
             Here is my{' '}
             <a
               className="text-foreground underline"
-              href="/pdf/Zhengyang_li_CV(2026.7.12).pdf"
+              href="/pdf/Zhengyang_li_CV_ARVR.pdf"
               target="_blank"
               rel="noopener noreferrer"
             >
@@ -324,6 +312,20 @@ export default function Personal() {
             ))}
           </AnimatePresence>
         </div>
+      </motion.section>
+
+      <motion.section
+        variants={VARIANTS_SECTION}
+        transition={TRANSITION_SECTION}
+      >
+        <h3 className="mb-3 text-lg font-medium">Art & Design</h3>
+        <p className="text-muted-foreground mb-3">
+          I started as an art student — drawing, photography, experimental
+          film, and architecture. Selected works from along the way.
+        </p>
+        <Link href="/art" className="text-foreground underline">
+          See selected works →
+        </Link>
       </motion.section>
 
       {/* <motion.section

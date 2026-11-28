@@ -15,7 +15,8 @@ export function Header() {
 
   if (
     pathname?.startsWith('/projects') ||
-    pathname?.startsWith('/blog')
+    pathname?.startsWith('/blog') ||
+    pathname?.startsWith('/art')
   ) {
     return null
   }
@@ -34,7 +35,7 @@ export function Header() {
               alt="Zhengyang Li"
               width={700}
               height={700}
-              className="h-40 w-28 rounded-md object-cover"
+              className="h-40 w-36 rounded-md object-cover"
             />
           </Tilt>
         </motion.div>

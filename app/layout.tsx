@@ -1,5 +1,5 @@
 import type { Metadata, Viewport } from 'next'
-import { Geist, Geist_Mono } from 'next/font/google'
+import localFont from 'next/font/local'
 import './globals.css'
 import { Header } from './header'
 import { Footer } from './footer'
@@ -31,14 +31,18 @@ export const metadata: Metadata = {
   },
 }
 
-const geist = Geist({
+const geist = localFont({
+  src: [
+    { path: '../public/fonts/geist-400.woff2', weight: '400' },
+    { path: '../public/fonts/geist-500.woff2', weight: '500' },
+    { path: '../public/fonts/geist-600.woff2', weight: '600' },
+  ],
   variable: '--font-geist',
-  subsets: ['latin'],
 })
 
-const geistMono = Geist_Mono({
+const geistMono = localFont({
+  src: [{ path: '../public/fonts/geist-mono-400.woff2', weight: '400' }],
   variable: '--font-geist-mono',
-  subsets: ['latin'],
 })
 
 export default function RootLayout({
