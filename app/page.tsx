@@ -111,11 +111,12 @@ export default function Personal() {
           </p>
           <br />
           <p className="text-muted-foreground">
-            My research focuses on Human-Centered AI and Human-AI Interaction.
-            I am interested in designing intelligent interactive systems that
-            understand human states and intent — especially through
-            physiological and behavioral signals — and adapt to support human
-            thinking and action.
+            I am interested in computational approaches to human-computer
+            interaction (HCI), particularly how interactive systems can infer
+            human states and intentions from physiological and behavioral
+            signals, and adapt to support human thinking and action. I enjoy
+            exploring these questions through multimodal sensing, computational
+            modeling, and interactive prototyping.
           </p>
           <p className="text-muted-foreground mt-3">
             Here is my{' '}
