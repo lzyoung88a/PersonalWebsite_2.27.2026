@@ -36,7 +36,21 @@ const DRAWINGS: Work[] = [
 ]
 
 /** 摄影 */
-const PHOTOGRAPHY: Work[] = []
+const PHOTOGRAPHY: Work[] = [
+  { src: `${ART_IMG}/photo-01.jpg`, title: 'Riverside', note: 'children playing at the edge of the city, b/w' },
+  { src: `${ART_IMG}/photo-02.jpg`, title: 'Airport, early morning', note: 'luggage carts in line, b/w' },
+  { src: `${ART_IMG}/photo-03.jpg`, title: 'Rain walk', note: 'a transparent umbrella, b/w' },
+  { src: `${ART_IMG}/photo-04.jpg`, title: 'A balloon', year: '2025', note: 'Kobe, b/w' },
+  { src: `${ART_IMG}/photo-05.jpg`, title: 'Wedding & pigeon', year: '2025', note: 'Kobe, b/w' },
+  { src: `${ART_IMG}/photo-06.jpg`, title: 'Misty cliff', year: '2025', note: 'Shangri-La, b/w' },
+  { src: `${ART_IMG}/photo-07.jpg`, title: 'Visitor', note: 'a sheep through the fence, b/w' },
+  { src: `${ART_IMG}/photo-08.jpg`, title: 'Wing', note: 'seagull over dark water, b/w' },
+  { src: `${ART_IMG}/photo-09.jpg`, title: 'Joinery', note: 'weathered wood against the sky, b/w' },
+  { src: `${ART_IMG}/photo-10.jpg`, title: 'Red water', note: 'reflections' },
+  { src: `${ART_IMG}/photo-11.jpg`, title: 'Fishing poles', note: 'nets and poles in the lake' },
+  { src: `${ART_IMG}/photo-12.jpg`, title: 'Cloud on water', note: 'a glowing cloud at night' },
+  { src: `${ART_IMG}/photo-13.jpg`, title: 'Against the light', note: 'family by the window' },
+]
 
 /** 实验影像（mp4 文件，放 public/img/art/） */
 const FILMS: Film[] = [
@@ -64,7 +78,14 @@ const FILMS: Film[] = [
 ]
 
 /** 建筑设计（港大夏令营 / 同济 Digital Future） */
-const ARCHITECTURE: Work[] = []
+const ARCHITECTURE: Work[] = [
+  { src: `${ART_IMG}/arch-01.jpg`, title: 'Site — Penny’s Bay', note: 'Lantau Island, next to Hong Kong Disneyland' },
+  { src: `${ART_IMG}/arch-02.jpg`, title: 'Final render', note: 'floating glass domes on lily-pad platforms' },
+  { src: `${ART_IMG}/arch-03.jpg`, title: 'Structural study', note: 'voronoi-pattern shells' },
+  { src: `${ART_IMG}/arch-04.jpg`, title: 'Massing', note: 'axonometric drawing' },
+  { src: `${ART_IMG}/arch-05.jpg`, title: 'Aerial view', note: 'walkway linking the domes over water' },
+  { src: `${ART_IMG}/arch-06.jpg`, title: 'Program', note: 'functional zoning diagrams' },
+]
 
 function ZoomImage({ src, alt }: { src: string; alt: string }) {
   return (
@@ -101,14 +122,14 @@ function ArtSection({
   title,
   description,
   works,
-  marquee = false,
+  layout = 'grid',
   children,
 }: {
   id: string
   title: string
   description: string
   works: Work[]
-  marquee?: boolean
+  layout?: 'grid' | 'masonry' | 'marquee'
   children?: React.ReactNode
 }) {
   return (
@@ -122,9 +143,8 @@ function ArtSection({
     >
       <h2 className="text-foreground text-lg font-medium">{title}</h2>
       <p className="text-muted-foreground">{description}</p>
-      {children}
       {works.length > 0 ? (
-        marquee ? (
+        layout === 'marquee' ? (
           <InfiniteSlider speed={30} speedOnHover={15} gap={28}>
             {works.map((w) => (
               <figure key={w.src} className="w-auto shrink-0">
@@ -145,6 +165,19 @@ function ArtSection({
               </figure>
             ))}
           </InfiniteSlider>
+        ) : layout === 'masonry' ? (
+          <div className="columns-2 gap-3 sm:columns-3 [&>figure]:mb-3">
+            {works.map((w) => (
+              <figure key={w.src} className="break-inside-avoid">
+                <ZoomImage src={w.src} alt={w.title} />
+                <figcaption className="text-muted-foreground mt-2 text-xs">
+                  {w.title}
+                  {w.year ? ` · ${w.year}` : ''}
+                  {w.note ? ` — ${w.note}` : ''}
+                </figcaption>
+              </figure>
+            ))}
+          </div>
         ) : (
           <div className="grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-4">
             {works.map((w) => (
@@ -164,6 +197,7 @@ function ArtSection({
           Works coming soon.
         </p>
       )}
+      {children}
     </motion.section>
   )
 }
@@ -202,7 +236,7 @@ export default function ArtPage() {
         title="Drawings & Paintings"
         description="Works from my years as an art student in high school."
         works={DRAWINGS}
-        marquee
+        layout="marquee"
       />
 
       <ArtSection
@@ -210,7 +244,23 @@ export default function ArtPage() {
         title="Photography"
         description="Selected photographs."
         works={PHOTOGRAPHY}
-      />
+        layout="masonry"
+      >
+        <InfiniteSlider speed={40} gap={16}>
+          {PHOTOGRAPHY.map((w) => (
+            <Image
+              key={w.src}
+              src={w.src}
+              alt={w.title}
+              width={900}
+              height={900}
+              className="h-24 w-auto rounded-sm object-cover opacity-80 transition-opacity hover:opacity-100"
+              quality={80}
+              draggable={false}
+            />
+          ))}
+        </InfiniteSlider>
+      </ArtSection>
 
       <motion.section
         id="films"
@@ -273,6 +323,7 @@ export default function ArtPage() {
         title="Architecture & Design"
         description="University of Hong Kong architecture summer camp, and Tongji University's Digital Future summer program — exploring the relationship between architecture and music."
         works={ARCHITECTURE}
+        layout="masonry"
       />
     </main>
   )
