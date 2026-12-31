@@ -100,7 +100,11 @@ export const BLOG_POSTS: BlogPost[] = [
 ]
 
 export const SOCIAL_LINKS: SocialLink[] = [
-  // empty to hide Connect buttons
+  {
+    label: 'LinkedIn',
+    link: 'https://www.linkedin.com/in/zhengyang-li-9663542a5',
+    icon: 'Linkedin',
+  },
 ]
 
 export const EMAIL = 'lzyqwe2500@outlook.com'
