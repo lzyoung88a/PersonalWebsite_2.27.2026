@@ -24,6 +24,20 @@ export const metadata: Metadata = {
     template: `%s | ${PERSONAL_INFO.name.english}`,
   },
   description: `${PERSONAL_INFO.name.english}'s personal website.`,
+  openGraph: {
+    title: PERSONAL_INFO.name.english,
+    description: `${PERSONAL_INFO.name.english} — M.S. student in Information Science at UT Austin, working on computational HCI and human augmentation.`,
+    url: SITE_URL,
+    siteName: PERSONAL_INFO.name.english,
+    images: ['/preview.png'],
+    type: 'website',
+  },
+  twitter: {
+    card: 'summary_large_image',
+    title: PERSONAL_INFO.name.english,
+    description: `${PERSONAL_INFO.name.english} — M.S. student in Information Science at UT Austin, working on computational HCI and human augmentation.`,
+    images: ['/preview.png'],
+  },
   icons: {
     icon: '/icon.svg',
     shortcut: '/icon.svg',
