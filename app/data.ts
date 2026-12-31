@@ -53,17 +53,6 @@ export const PROJECTS: Project[] = [
   },
   {
     title:
-      'DocLens: A Visualization System for Multi-Document Operations and Knowledge Base Retrieval in LLMs',
-    authors: ['Zhengyang Li'],
-    year: 2025,
-    image: '/img/projects/doclen2.png',
-    selected: false,
-    description:
-      'LLMs are widely used in document tasks, but current LLM-assisted tools lack transparency and fine-grained control over content retrieval and utilization. We present DocLens, a visual interactive system for LLM multi-document operations and knowledge base retrieval. It features a map-based interface for intuitive document filtering, plus a multifunctional panel with text highlighting, real-time LLM content visualization, customizable rules, and seamless knowledge base integration for persistent storage.',
-    id: 'liu2025uistdc',
-  },
-  {
-    title:
       'Seasonal Perception and Sentiment in Urban Scenes: A Multimodal Time-Series Study Using Social Media Data',
     authors: ['Yan Lan', 'Jinghan Liu', 'Zhengyang Li', 'Han Tu'],
     year: 2025,
@@ -77,18 +66,6 @@ export const PROJECTS: Project[] = [
     description:
       'Street view data aids urban visual assessment but lacks temporal resolution, impeding dynamic human perception research. We propose a dual-path multimodal framework using social media to analyze seasonal urban perception, and via deep learning, YOLO and SNLP, we analyzed scene classifications and object-sentiment correlations in Beijing’s Second Ring Road. Results show natural scenes vary seasonally while architectural/cultural ones are stable; vegetation/buildings drive consistent positive sentiment, with other elements showing seasonal emotional fluctuations. This validates social media’s potential for dynamic urban perception analysis.',
     id: 'liu2025inner',
-  },
-  {
-    title:
-      'TextScape: An Interactive Visualization System for Exploring Complex Literary Texts',
-    authors: ['Zhengyang Li', 'Wenyan Xie', 'Zhenzhen Guo'],
-    year: 2024,
-    image: '/img/projects/Portfolio_Zhengyang Li_0116(1)_14.png',
-    selected: true,
-    description:
-      'TextScape is an interactive visualization system for exploring complex literary texts through multiple structural views. It transforms characters, locations, and sentence-level relationships into visual maps that help readers trace narrative patterns, compare chapters, and make sense of dense storylines. By combining text analysis, network visualization, and spatial mapping, the system supports a more exploratory way to understand long-form literature.',
-
-    id: 'liu2024humanio',
   },
 ]
 
