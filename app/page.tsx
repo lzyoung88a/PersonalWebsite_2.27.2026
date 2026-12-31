@@ -333,12 +333,38 @@ export default function Personal() {
         transition={TRANSITION_SECTION}
       >
         <h3 className="mb-3 text-lg font-medium">Art & Design</h3>
-        <p className="text-muted-foreground mb-3">
+        <p className="text-muted-foreground mb-4">
           I started as an art student — drawing, photography, experimental
           film, and architecture. Selected works from along the way.
         </p>
-        <Link href="/art" className="text-foreground underline">
-          See selected works →
+        <Link href="/art" className="group block">
+          <div className="grid grid-cols-2 gap-2 sm:grid-cols-4">
+            {[
+              { src: '/img/art/photo-01.jpg', alt: 'Photography' },
+              { src: '/img/art/arch-06.jpg', alt: 'Architecture' },
+              { src: '/img/art/drawing-01.jpg', alt: 'Drawing' },
+              { src: '/img/art/film-still.jpg', alt: 'Experimental film' },
+            ].map((item) => (
+              <div
+                key={item.src}
+                className="group/thumb relative aspect-[4/3] overflow-hidden rounded-md"
+              >
+                <Image
+                  src={item.src}
+                  alt={item.alt}
+                  fill
+                  sizes="(max-width: 640px) 50vw, 25vw"
+                  className="object-cover transition-transform duration-300 ease-out group-hover/thumb:scale-105"
+                />
+                <span className="absolute bottom-1.5 left-2 text-[10px] font-medium tracking-wide text-white/90 opacity-0 drop-shadow transition-opacity duration-300 group-hover/thumb:opacity-100">
+                  {item.alt}
+                </span>
+              </div>
+            ))}
+          </div>
+          <span className="text-foreground mt-3 inline-block underline underline-offset-4">
+            See selected works →
+          </span>
         </Link>
       </motion.section>
 
