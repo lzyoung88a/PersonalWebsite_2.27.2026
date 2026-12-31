@@ -1,0 +1,38 @@
+# Zhengyang Li (Zayne Li)
+
+> Zhengyang Li is a master's student in Information Science at The University
+> of Texas at Austin, School of Computing. He works with Prof. Yudai Tanaka
+> in the Symbiotic Interfaces Lab (Department of Computer Science).
+
+His research interests lie at the intersection of computational
+human-computer interaction (HCI) and human augmentation: how interactive
+systems can sense and understand people through physiological and
+behavioral signals, and adapt their interactions to extend human
+perception, cognition, and action. He explores these questions through
+multimodal sensing, machine learning, computational modeling, and
+interactive prototyping, with a particular interest in XR and wearable
+interfaces.
+
+## Publications
+
+- Cognitive Load-Driven VR Memory Palaces: Personalizing Focus and Recall.
+  Zhengyang Li, Hailing Deng. HCII 2025, Poster.
+  https://doi.org/10.1007/978-3-032-12773-0_24
+- Seasonal Perception and Sentiment in Urban Scenes: A Multimodal
+  Time-Series Study Using Social Media Data. Yan Lan, Jinghan Liu,
+  Zhengyang Li, Han Tu. eCAADe 2025.
+  https://papers.cumincad.org/cgi-bin/works/paper/ecaade2025_405
+
+## Pages
+
+- Home: https://zhengyangzayne2005.com/
+- Art & Design works: https://zhengyangzayne2005.com/art
+- Mind-Adaptive Space (EEG-informed adaptive VR, undergraduate thesis):
+  https://zhengyangzayne2005.com/projects/mind-adaptive-space
+- Seasonal Perception in Urban Scenes:
+  https://zhengyangzayne2005.com/projects/seasonal-perception
+
+## Contact
+
+- Email: zl24282@austin.eid.utexas.edu
+- LinkedIn: https://www.linkedin.com/in/zhengyang-li-9663542a5

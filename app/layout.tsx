@@ -64,11 +64,47 @@ export default function RootLayout({
 }: Readonly<{
   children: React.ReactNode
 }>) {
+  const jsonLd = {
+    '@context': 'https://schema.org',
+    '@type': 'Person',
+    name: 'Zhengyang Li',
+    alternateName: ['Zayne Li', '李正扬'],
+    url: SITE_URL,
+    email: 'mailto:zl24282@austin.eid.utexas.edu',
+    image: `${SITE_URL}/img/projects/touxiang.jpg`,
+    jobTitle: 'M.S. Student in Information Science',
+    affiliation: {
+      '@type': 'CollegeOrUniversity',
+      name: 'The University of Texas at Austin',
+      department: 'School of Computing',
+    },
+    worksFor: {
+      '@type': 'ResearchOrganization',
+      name: 'Symbiotic Interfaces Lab, The University of Texas at Austin',
+      url: 'https://symbiotic-interfaces.cs.utexas.edu/',
+    },
+    knowsAbout: [
+      'Human-Computer Interaction',
+      'Human Augmentation',
+      'Physiological Sensing',
+      'Extended Reality',
+      'Wearable Interfaces',
+    ],
+    sameAs: [
+      'https://www.linkedin.com/in/zhengyang-li-9663542a5',
+      'https://github.com/lzyoung88a',
+    ],
+  }
+
   return (
     <html lang="en" suppressHydrationWarning>
       <body
         className={`${geist.variable} ${geistMono.variable} bg-background tracking-tight antialiased`}
       >
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+        />
         <ThemeProvider
           enableSystem={true}
           attribute="class"
