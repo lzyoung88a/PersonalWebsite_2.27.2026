@@ -203,6 +203,23 @@ function ArtSection({
 }
 
 export default function ArtPage() {
+  React.useEffect(() => {
+    const hash = window.location.hash.slice(1)
+    if (!hash) return
+    // Sections mount with staggered animations; retry scrolling until found.
+    let tries = 0
+    const timer = setInterval(() => {
+      const el = document.getElementById(hash)
+      if (el) {
+        el.scrollIntoView({ behavior: 'smooth', block: 'start' })
+        clearInterval(timer)
+      } else if (++tries > 20) {
+        clearInterval(timer)
+      }
+    }, 100)
+    return () => clearInterval(timer)
+  }, [])
+
   return (
     <main className="space-y-16">
       <div className="space-y-8">
