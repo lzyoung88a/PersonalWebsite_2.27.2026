@@ -111,12 +111,15 @@ export default function Personal() {
           </p>
           <br />
           <p className="text-muted-foreground">
-            I am interested in computational approaches to human-computer
-            interaction (HCI), particularly how interactive systems can infer
-            human states and intentions from physiological and behavioral
-            signals, and adapt to support human thinking and action. I enjoy
-            exploring these questions through multimodal sensing, computational
-            modeling, and interactive prototyping.
+            My research interests lie at the intersection of computational
+            human-computer interaction (HCI) and human augmentation. I am
+            interested in how interactive systems can sense and understand
+            people through physiological and behavioral signals, and adapt
+            their interactions to extend human perception, cognition, and
+            action. I explore these questions through multimodal sensing,
+            machine learning, computational modeling, and interactive
+            prototyping, with a particular interest in XR and wearable
+            interfaces.
           </p>
           <p className="text-muted-foreground mt-3">
             I am a master&apos;s student in Information Science at UT Austin,
