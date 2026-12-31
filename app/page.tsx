@@ -119,6 +119,19 @@ export default function Personal() {
             modeling, and interactive prototyping.
           </p>
           <p className="text-muted-foreground mt-3">
+            I am a master&apos;s student in Information Science at UT Austin,
+            working with Prof. Yudai Tanaka in the{' '}
+            <a
+              className="text-foreground underline"
+              href="https://symbiotic-interfaces.cs.utexas.edu/"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Symbiotic Interfaces Lab
+            </a>{' '}
+            (Department of Computer Science).
+          </p>
+          <p className="text-muted-foreground mt-3">
             Here is my{' '}
             <a
               className="text-foreground underline"
