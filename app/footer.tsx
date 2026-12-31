@@ -97,7 +97,7 @@ export function Footer() {
             },
           }}
         >
-          <span>© 2025 {PERSONAL_INFO.name.english}</span>
+          <span>© 2026 {PERSONAL_INFO.name.english}</span>
           <a
             href="https://github.com/xybruceliu/brucespage"
             target="_blank"

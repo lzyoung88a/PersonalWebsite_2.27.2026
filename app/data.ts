@@ -23,17 +23,17 @@ type SocialLink = {
   icon: string
 }
 
-export const SITE_URL = 'https://liubruce.me'
+export const SITE_URL = 'https://zhengyangzayne2005.com'
 
 export const PERSONAL_INFO = {
   name: {
     english: 'Zhengyang Li',
     chinese: '李正扬',
   },
-  title: 'Ph.D. Candidate @ UCLA',
+  title: 'M.S. Student in Information Science @ UT Austin',
 }
 
-export const HIGHLIGHTED_AUTHORS = ['Xingyu Bruce Liu', 'Xingyu Liu']
+export const HIGHLIGHTED_AUTHORS: string[] = []
 
 export const PROJECTS: Project[] = [
   {
